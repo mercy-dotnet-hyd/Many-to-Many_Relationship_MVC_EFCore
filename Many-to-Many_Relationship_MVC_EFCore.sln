@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Many-to-Many_Relationship_MVC_EFCore", "Many-to-Many_Relationship_MVC_EFCore\Many-to-Many_Relationship_MVC_EFCore.csproj", "{999692F9-3315-49EA-84A8-729C8A4BEE32}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{999692F9-3315-49EA-84A8-729C8A4BEE32}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{999692F9-3315-49EA-84A8-729C8A4BEE32}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{999692F9-3315-49EA-84A8-729C8A4BEE32}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{999692F9-3315-49EA-84A8-729C8A4BEE32}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {177CE648-641D-47C3-BB9B-54B223122F88}
+	EndGlobalSection
+EndGlobal
